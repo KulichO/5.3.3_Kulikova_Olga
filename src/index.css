@@ -1,0 +1,17 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+}
+
+.city-tab {
+  padding-bottom: 8px;
+}
+
+.city-tab[data-active] {
+  border-bottom: 2px solid #4263eb;
+}
